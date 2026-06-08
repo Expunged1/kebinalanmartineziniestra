@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia del Deportivo Toluca</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #c8102e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #c8102e;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+        .highlight {
+            background-color: #ffe5e5;
+            padding: 10px;
+            border-left: 5px solid #c8102e;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Historia del Deportivo Toluca</h1>
+        <p>Uno de los clubes más importantes del fútbol mexicano</p>
+    </header>
+
+    <main>
+        <h2>Fundación</h2>
+        <p>
+            El Club Deportivo Toluca fue fundado el 12 de febrero de 1917 en la ciudad de Toluca,
+            Estado de México. Es uno de los equipos con mayor tradición en el fútbol mexicano.
+        </p>
+
+        <h2>Primeros años</h2>
+        <p>
+            Durante sus primeras décadas, el club participó en torneos regionales y poco a poco
+            se consolidó como una institución deportiva importante. En 1953 logró ingresar a la
+            Primera División del fútbol mexicano.
+        </p>
+
+        <h2>Época Dorada</h2>
+        <p>
+            Toluca alcanzó gran éxito en las décadas de 1960 y 1970, obteniendo sus primeros
+            campeonatos de liga. Sin embargo, su época más brillante llegó a finales de los años
+            90 y principios de los 2000.
+        </p>
+
+        <div class="highlight">
+            <strong>Dato destacado:</strong> Bajo la dirección técnica de Enrique Meza,
+            Toluca conquistó varios títulos y se convirtió en uno de los equipos más dominantes
+            del fútbol mexicano.
+        </div>
+
+        <h2>Jugadores Históricos</h2>
+        <ul>
+            <li>José Saturnino Cardozo</li>
+            <li>Vicente Pereda</li>
+            <li>Hernán Cristante</li>
+            <li>Antonio Naelson "Sinha"</li>
+        </ul>
+
+        <h2>Actualidad</h2>
+        <p>
+            El Deportivo Toluca continúa siendo uno de los clubes más importantes de México,
+            reconocido por su afición, su historia y su constante participación en los torneos
+            nacionales e internacionales.
+        </p>
+
+        <h2>Palmarés</h2>
+        <p>
+            Toluca ha conquistado múltiples campeonatos de liga, posicionándose entre los equipos
+            más ganadores del fútbol mexicano.
+        </p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Página informativa sobre el Club Deportivo Toluca</p>
+    </footer>
+
+</body>
+</html>
